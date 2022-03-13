@@ -15,7 +15,7 @@ It's a transaction where you enter the part of the invoice for the chargeable co
 1. In the **Goods Receipts** section,  insert which goods receipts you want to create deductible payables for.
 2. In the **Processing** section, select **Display Goods Receipts**.
 3. In the **Display Options** section, select **Good Receipts to be Processed**.
-4. In the **Display Options** section, select **Consumption Not Posted**
+4. In the **Display Options** section, select **Consumption Not Posted**.
 5. Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png) icon to show a list of invoices that contains chargeable components that you can create deductible payables for as the image below.
 
 ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/dp.png)
@@ -33,6 +33,6 @@ It's a transaction where you enter the part of the invoice for the chargeable co
       * Click the  icon ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png).
       * Check the list of line items.
       * Repeat the action until the list contains all of the items that you want to see.
-      * Go to the Enter Deductible Payables page.
+      * Go to the **Enter Deductible Payables** page.
       * Change **Display Goods Receipts** to **Post Deductible Payable**.
       * Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png)  icon.
