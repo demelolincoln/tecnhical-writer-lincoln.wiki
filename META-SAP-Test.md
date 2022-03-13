@@ -33,6 +33,7 @@ It's a transaction where you enter the part of the invoice for the chargeable co
       * Click the  icon ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png).
       * Check the list of line items.
       * Repeat the action until the list contains all of the items that you want to see.
-      * Go to the **Enter Deductible Payables** page.
-      * Change **Display Goods Receipts** to **Post Deductible Payable**.
-      * Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png)  icon.
+5. Go to the **Enter Deductible Payables** page.
+6. Change **Display Goods Receipts** to **Post Deductible Payable**.
+
+7. Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png)  icon.
