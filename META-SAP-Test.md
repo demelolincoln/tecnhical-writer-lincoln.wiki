@@ -2,10 +2,6 @@
 
 It's a transaction where you enter the part of the invoice for the chargeable components (labor + cost of the components of the product) that went into the subcontracting product.
 
-1. [Muting Words, Phrases or Hashtags](#Title-of-my-document)
-2. [Blocking Users](#Title-of-my-document)
-3. [How to Private Your Account](#Title-of-my-document)
-
 ## How to create deductible payables
 ### Go to the Enter Deductible Payables page
 
@@ -20,9 +16,23 @@ It's a transaction where you enter the part of the invoice for the chargeable co
 2. In the **Processing** section, select **Display Goods Receipts**.
 3. In the **Display Options** section, select **Good Receipts to be Processed**.
 4. In the **Display Options** section, select **Consumption Not Posted**
+5. Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png) icon to show a list of invoices that contains chargeable components that you can create deductible payables for as the image below.
 
+![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/dp.png)
 
+### Create deductible payables
 
-| words | phrases | hashtags |
---- | --- | --- |
-
+1. If you want to create one or two deductible payables, you can create them from the list directly, even in display mode.
+2. If you want to create three or more, make sure that the list contains all of the items that you want to create deductible payables for.
+3. If the information shown in the list is correct:
+      * Select the items that you want to create deductible payables for.
+      * Create ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/create%20icon.png)
+4. If the information shown in the list is **_not_** correct,
+      * Go to the **Enter Deductible Payables** page.
+      * Change the entries in the Goods Receipt section.
+      * Click the  icon ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png).
+      * Check the list of line items.
+      * Repeat the action until the list contains all of the items that you want to see.
+      * Go to the Enter Deductible Payables page.
+      * Change **Display Goods Receipts** to **Post Deductible Payable**.
+      * Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png)  icon.
