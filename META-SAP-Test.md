@@ -1,4 +1,4 @@
-# Privacity
+# What Is Deductible payables?
 ## How to Mute Words, Blocking Users and Private Your Account
 
 1. [Muting Words, Phrases or Hashtags](#Title-of-my-document)
