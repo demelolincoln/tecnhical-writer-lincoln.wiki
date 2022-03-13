@@ -9,16 +9,19 @@ It's a transaction where you enter the part of the invoice for the chargeable co
 ## How to create deductible payables
 ### Go to the Enter Deductible Payables page
 
-1.  On the menu, select **Processes**.
-2.  Enter **Deductible Payables**. You will see a screen as the image below.
+1. On the menu, select **Processes**.
+2. Enter **Deductible Payables**. You will see a screen as the image below.
 
-![Image 1](https://ibb.co/jJTrdSk)
+![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/image.png)
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
+### Fill in with the information about the goods receipts
+
+1. In the **Goods Receipts** section,  insert which goods receipts you want to create deductible payables for.
+2. In the **Processing** section, select **Display Goods Receipts**.
+3. In the **Display Options** section, select **Good Receipts to be Processed**.
+4. In the **Display Options** section, select **Consumption Not Posted**
+
+
 
 | words | phrases | hashtags |
 --- | --- | --- |
