@@ -35,5 +35,8 @@ It's a transaction where you enter the part of the invoice for the chargeable co
       * Repeat the action until the list contains all of the items that you want to see.
 5. Go to the **Enter Deductible Payables** page.
 6. Change **Display Goods Receipts** to **Post Deductible Payable**.
-
 7. Click the ![](https://github.com/demelolincoln/tecnhical-writer-lincoln/blob/main/check.png)  icon.
+8. [See more.](https://www.sap.com/brazil/index.html?url_id=auto_hp_redirect_brazil)
+
+### Github
+To see this documentation on Github, please [click here]. (https://github.com/demelolincoln/tecnhical-writer-lincoln/wiki/META-SAP-Test)
