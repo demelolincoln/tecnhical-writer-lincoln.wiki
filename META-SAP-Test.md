@@ -39,4 +39,4 @@ It's a transaction where you enter the part of the invoice for the chargeable co
 8. [See more.](https://www.sap.com/brazil/index.html?url_id=auto_hp_redirect_brazil)
 
 ### Github
-To see this documentation on Github, please [click here]. (https://github.com/demelolincoln/tecnhical-writer-lincoln/wiki/META-SAP-Test)
+To see this documentation on Github, please [click here](https://github.com/demelolincoln/tecnhical-writer-lincoln/wiki/META-SAP-Test).
